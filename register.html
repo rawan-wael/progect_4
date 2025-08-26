@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>register Page</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header>
+        <a href="index.html" class="brand">
+        <img src="images/18.jpg" alt="" width="220" height="80">
+        </a>
+    </header>
+    <section class="section-form">
+        <form onsubmit="register(event)">
+            <h3 class="">First Name</h3>
+            <input type="text" id="name" placeholder="First Name" required />
+            <h3 class="na">Last Name</h3>
+            <input type="text" id="name" class="nam" placeholder="Last Name" required />
+            <h3 class="em">Email</h3>
+            <input type="email" id="email" placeholder=" Enter email" required />
+            <h3>Password</h3>
+            <input type="password" id="password" placeholder="Enter password" required />
+            <br>
+            <button type="submit" style="background-color: blue; color: white; border-radius: 3px; width: 65px; height: 30px; border: none; cursor: pointer;">Register</button>
+            <br>
+            <br>
+            Have an account?<a href="login.html" style="text-decoration: none;">Login</a>
+        </form>
+    </section>
+
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+
+               <!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body >
+  <header>
+            <a href="index.html" class="brand">
+                <img src="images/18.jpg" alt="" width="220" height="80" >
+            </a>
+            <div class="header-icons">
+                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+                <!-- <a href="register.html">Login</a> -->
+                <span id="auth-links"></span>
+                
+
+                <!-- <a href="login.html">Logout</a>  -->
+                <!-- <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+                <span id="auth-links"></span> -->
+  </header>
+
+  <div class="search-container">
+    <select id="searchType">
+      <option value="product" class="op">Search by Product Name</option>
+      <option value="category" class="op">Search by Category</option>
+    </select>
+  
+    <input type="text" id="searchInput" class="searchInput" placeholder="Search..." oninput="performSearch()" />
+  
+    <button onclick="performSearch()" class="bt">Search</button>
+  </div>
+
+
+  <main>
+    <section class="products" id="product-list">
+        <div class="contaier">
+                <div class="product_item text1 card" data-name="Golden Starfish earring" data-category="Necklace">
+                    <img class="product_item_img" src="images/8.jpg" alt="">
+                    <div class="product_item_desc"> 
+                        <br>
+                        <h2>Golden Starfish earring</h2>
+                        <p>Price: $400</p>
+                        <span>Category: Necklace</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <div class="product_item text2 card" data-name="Golden Necklace" data-category="Necklace">
+                    <img class="product_item_img" src="images/5.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>Beigh Heels</h2>
+                        <p>Price: $450</p>
+                        <span>Category: Heels</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <div class="product_item text3 card" data-name="Golden Ring" data-category="ring">
+                    <img class="product_item_img" src="images/4.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>Tiger Sunglasses</h2>
+                        <p>Price: $300</p>
+                        <span>Category:Sunglasses</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <br>
+
+                <div class="product_item text1 card" data-name="Silver ring" data-category="ring">
+                    <img class="product_item_img" src="images/3.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>White Bag</h2>
+                        <p>Price: $300</p>
+                        <span>Category: Bages</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+                <div class="product_item text2 card"
+                data-name="Golden Bracelet" data-category="Bracelet">
+                    <img class="product_item_img" src="images/2.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>Golden Bracelet</h2>
+                        <p>Price: 500</p>
+                        <span>Category: Bracelet </span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <div class="product_item text3 card" data-name="Silver Necklace" data-category="Necklace">
+                    <img class="product_item_img" src="images/6.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>Classic Watch</h2>
+                        <p>Price: $450</p>
+                        <span>Category: Watches</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <br>
+
+                <div class="product_item text1 card" data-name="Earrings" data-category="Earrings">
+                    <img class="product_item_img" src="images/7.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>Waist belt</h2>
+                        <p>Price: $250</p>
+                        <span>Category:Belts</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <div class="product_item text2 card" data-name="Widding rings" data-category="ring">
+                    <img class="product_item_img" src="images/9.jpg" alt="">
+                    <div class="product_item_desc">
+                        <br>
+                        <h2>Selver rings</h2>
+                        <p>Price: $2450</p>
+                        <span>Category: rings</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+                <div class="product_item text3 card" data-name="Golden Bangle" data-category="Bangle">
+                    <img class="product_item_img" src="images/1.jpg" alt="">
+                    <div class="product_item_desc"> 
+                        <br>
+                        <h2>Golden Bangle</h2>
+                        <p>Price: $400</p>
+                        <span>Category: Bangle</span>
+                    </div>
+                    <div class="product_item_action">
+                        <button class="Add_To_Cart">Add To Cart</button>
+                        <i class="far fa-heart fav"></i>
+                    </div>
+                </div>
+
+        </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

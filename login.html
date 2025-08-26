@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login_page</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header>
+        <a href="index.html" class="brand">
+        <img src="images/18.jpg" alt="" width="220" height="80">
+        </a>
+    </header>
+    <section class="section-form">
+        <form onsubmit="login(event)">
+            <h3 class="em">Email</h3>
+            <input type="email" id="email" placeholder=" Enter email" required />
+            <h3>Password</h3>
+            <input type="password" id="password" placeholder="Enter password" required />
+            <br>
+
+
+            <div class="form-check form-switch">
+                <input type="checkbox" class="form-check-input " id="rememberMe" />
+                <label class="form-check-label" for="rememberMe">Remember me</label>
+              </div>
+              <br>
+            <button type="submit" style="background-color: blue; color: white; border-radius: 3px; width: 55px; height: 30px; border: none; cursor: pointer;">Login</button>
+            <br>
+            <br>
+            Don't have an account?<a href="register.html" style="text-decoration: none;">Register</a>
+        </form>
+    </section>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
